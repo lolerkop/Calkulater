@@ -3,31 +3,31 @@
 // A currency falls back to Exchange Rate API only when its own source is unavailable.
 export const generatedRatesToUSD = {
   USD: 1,
-  EUR: 0.93396843,
-  GBP: 0.78213318,
-  CHF: 0.86644251,
-  PLN: 4.1330905,
-  RON: 4.99561035,
-  TRY: 51.43812459,
-  UAH: 45.2383,
-  MDL: 18.7542,
+  EUR: 0.9354537,
+  GBP: 0.78212348,
+  CHF: 0.86501403,
+  PLN: 4.14761459,
+  RON: 5.00374181,
+  TRY: 51.46230122,
+  UAH: 45.1318,
+  MDL: 18.7706,
 } as const;
 
 export const generatedRateProvenance = {
-  EUR: { provider: 'ecb', date: '2026-12-21', fallback: false },
-  GBP: { provider: 'ecb', date: '2026-12-21', fallback: false },
-  CHF: { provider: 'ecb', date: '2026-12-21', fallback: false },
-  PLN: { provider: 'ecb', date: '2026-12-21', fallback: false },
-  RON: { provider: 'ecb', date: '2026-12-21', fallback: false },
-  TRY: { provider: 'ecb', date: '2026-12-21', fallback: false },
-  UAH: { provider: 'nbu', date: '2026-12-22', fallback: false },
-  MDL: { provider: 'bnm', date: '2026-12-22', fallback: false },
+  EUR: { provider: 'ecb', date: '2026-12-22', fallback: false },
+  GBP: { provider: 'ecb', date: '2026-12-22', fallback: false },
+  CHF: { provider: 'ecb', date: '2026-12-22', fallback: false },
+  PLN: { provider: 'ecb', date: '2026-12-22', fallback: false },
+  RON: { provider: 'ecb', date: '2026-12-22', fallback: false },
+  TRY: { provider: 'ecb', date: '2026-12-22', fallback: false },
+  UAH: { provider: 'nbu', date: '2026-12-23', fallback: false },
+  MDL: { provider: 'bnm', date: '2026-12-23', fallback: false },
 } as const;
 
 export const generatedRateSources = {
-  bnm: { label: "National Bank of Moldova", url: 'https://www.bnm.md/en/content/official-exchange-rates', date: '2026-12-22', fallback: false },
-  ecb: { label: "European Central Bank", url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html', date: '2026-12-21', fallback: false },
-  nbu: { label: "National Bank of Ukraine", url: 'https://bank.gov.ua/ua/markets/exchangerates', date: '2026-12-22', fallback: false },
+  bnm: { label: "National Bank of Moldova", url: 'https://www.bnm.md/en/content/official-exchange-rates', date: '2026-12-23', fallback: false },
+  ecb: { label: "European Central Bank", url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html', date: '2026-12-22', fallback: false },
+  nbu: { label: "National Bank of Ukraine", url: 'https://bank.gov.ua/ua/markets/exchangerates', date: '2026-12-23', fallback: false },
 } as const;
 
-export const generatedRatesDate = '2026-12-21';
+export const generatedRatesDate = '2026-12-22';
